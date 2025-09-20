@@ -1,0 +1,54 @@
+#include <stdio.h>
+int main() {
+
+char student_name [30];
+char student_section [20];
+float genAve, fgrade, sgrade, tgrade, lgrade;
+
+//input for name and section
+printf("Enter Complete Name: ");
+fgets(student_name, sizeof(student_name), stdin);
+
+printf("\nEnter Section: ");
+fgets(student_section, sizeof(student_section), stdin);
+
+printf("=============================\n");
+//entering grading
+printf("Enter 1st Quarter Grade: ");
+scanf("%f", &fgrade);
+printf("\nEnter 2nd Quarter Grade: ");
+scanf("%f", &sgrade);
+printf("\nEnter 3rd Quarter Grade: ");
+scanf("%f", &tgrade);
+printf("\nEnter 4th Quarter Grade: ");
+scanf("%f", &lgrade);
+
+printf("=============================\n");
+genAve = (fgrade + sgrade + tgrade + lgrade) / 4.0;
+
+//printing output
+printf("\nStudent: %s", student_name);
+printf("\nSection: %s", student_section);
+printf("\nGeneral Average: %.2f", genAve);
+
+//decision 
+
+
+if (genAve >= 90 && genAve <= 100) {
+    printf("\nRemarks: Outstanding");
+}
+else if (genAve >= 85 && genAve<= 89) {
+    printf("\nRemarks: Very Satisfactory");
+}
+else if (genAve >= 80 && genAve <= 84) {
+    printf("\nRemarks: Satisfactory");
+}
+else if (genAve >= 75 && genAve <= 79) {
+    printf("\nRemarks: Fair");
+}
+else {
+    printf("\nRemarks: Failed");
+}
+printf("\n=============================");
+return 0;
+}
